@@ -7,3 +7,4 @@
 - `2026-11-05`: chore: verify manifest.csv SHA-256 provenance format
 - `2026-11-05`: test: validate tank volume estimation unit conversion
 - `2026-11-06`: docs: add notes on cloud-masking exclusion criteria
+- `2026-11-07`: refactor: standardize temporal split configuration comments
