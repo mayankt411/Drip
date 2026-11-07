@@ -13,3 +13,4 @@
 - `2026-11-07`: docs: clarify Sentinel-2 band selection for shadow geometry
 - `2026-11-07`: test: verify Cushing AOI bounding box coordinate parsing
 - `2026-11-07`: refactor: tidy EIA weekly stocks alignment notes
+- `2026-11-08`: docs: document subpixel stop-gate threshold parameters
