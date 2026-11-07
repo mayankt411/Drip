@@ -9,3 +9,4 @@
 - `2026-11-06`: docs: add notes on cloud-masking exclusion criteria
 - `2026-11-07`: refactor: standardize temporal split configuration comments
 - `2026-11-07`: test: check residual summary CSV schema consistency
+- `2026-11-07`: docs: document reproducibility check workflow steps
