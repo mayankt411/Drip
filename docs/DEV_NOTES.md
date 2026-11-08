@@ -14,3 +14,4 @@
 - `2026-11-07`: test: verify Cushing AOI bounding box coordinate parsing
 - `2026-11-07`: refactor: tidy EIA weekly stocks alignment notes
 - `2026-11-08`: docs: document subpixel stop-gate threshold parameters
+- `2026-11-08`: chore: verify manifest.csv SHA-256 provenance format
