@@ -18,3 +18,4 @@
 - `2026-11-08`: test: validate tank volume estimation unit conversion
 - `2026-11-08`: docs: add notes on cloud-masking exclusion criteria
 - `2026-11-08`: refactor: standardize temporal split configuration comments
+- `2026-11-08`: test: check residual summary CSV schema consistency
