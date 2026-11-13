@@ -31,3 +31,4 @@
 - `2026-11-12`: test: check residual summary CSV schema consistency
 - `2026-11-12`: docs: document reproducibility check workflow steps
 - `2026-11-12`: docs: clarify Sentinel-2 band selection for shadow geometry
+- `2026-11-13`: test: verify Cushing AOI bounding box coordinate parsing
