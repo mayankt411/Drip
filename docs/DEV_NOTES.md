@@ -42,3 +42,4 @@
 - `2026-11-15`: docs: document reproducibility check workflow steps
 - `2026-11-16`: docs: clarify Sentinel-2 band selection for shadow geometry
 - `2026-11-16`: test: verify Cushing AOI bounding box coordinate parsing
+- `2026-11-16`: refactor: tidy EIA weekly stocks alignment notes
