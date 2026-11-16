@@ -45,3 +45,4 @@
 - `2026-11-16`: refactor: tidy EIA weekly stocks alignment notes
 - `2026-11-16`: docs: document subpixel stop-gate threshold parameters
 - `2026-11-16`: chore: verify manifest.csv SHA-256 provenance format
+- `2026-11-17`: test: validate tank volume estimation unit conversion
