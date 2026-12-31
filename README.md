@@ -4,7 +4,7 @@ A reproducible research pipeline and academic evidence base estimating crude oil
 
 ## Repository Layout
 ```
-oil-tank-inventory/
+Drip/
   configs/         # AOI coordinates, temporal splits, and locked thresholds
   data/
     raw/           # Read-only raw imagery and EIA JSON responses
